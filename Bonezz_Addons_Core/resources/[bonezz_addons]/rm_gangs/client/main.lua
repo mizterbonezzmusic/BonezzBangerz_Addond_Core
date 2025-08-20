@@ -1,0 +1,1 @@
+-- rm_gangs client hook

@@ -1,0 +1,2 @@
+-- example seed; edit to your schema
+-- INSERT INTO gangs (name,label) VALUES ('ballas','Ballas'),('grove','Grove Street Families');

@@ -1,0 +1,1 @@
+Install CORE:\n1) Upload 'resources' and 'sql' to server root.\n2) Import sql/bonezz_items.sql (+ gangs if applicable).\n3) In server.cfg ensure: ethical-mdt, rm_gangs, bonezz_npcdealers.\n4) Restart server.\n
